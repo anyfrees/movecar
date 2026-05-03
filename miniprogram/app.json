@@ -1,0 +1,24 @@
+{
+  "pages": [
+    "pages/requester/index",
+    "pages/owner/index",
+    "pages/settings/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "MoveCar 挪车",
+    "navigationBarBackgroundColor": "#0093E9",
+    "navigationBarTextStyle": "white",
+    "backgroundTextStyle": "light"
+  },
+  "tabBar": {
+    "color": "#666666",
+    "selectedColor": "#0093E9",
+    "list": [
+      { "pagePath": "pages/requester/index", "text": "请求挪车" },
+      { "pagePath": "pages/owner/index", "text": "车主确认" },
+      { "pagePath": "pages/settings/index", "text": "设置" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

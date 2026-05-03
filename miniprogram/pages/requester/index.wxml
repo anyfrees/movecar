@@ -1,0 +1,17 @@
+<view class="card">
+  <view class="title">🚗 请求车主挪车</view>
+  <view class="muted">当前用户ID：{{userId}}</view>
+  <textarea placeholder="请输入留言" value="{{message}}" bindinput="onInput" maxlength="100" style="height:180rpx;border:1rpx solid #ddd;padding:16rpx;border-radius:12rpx;margin-top:20rpx;"/>
+  <view style="margin-top:16rpx;display:flex;gap:12rpx;flex-wrap:wrap;">
+    <button size="mini" data-msg="您的车挡住我了" bindtap="quickMsg">挡路</button>
+    <button size="mini" data-msg="急事，麻烦尽快" bindtap="quickMsg">加急</button>
+    <button size="mini" data-msg="临时停靠一下" bindtap="quickMsg">临停</button>
+  </view>
+  <button class="btn-primary" style="margin-top:20rpx;" bindtap="sendNotify" loading="{{loading}}">通知车主</button>
+  <button style="margin-top:12rpx;" bindtap="checkStatus">查询状态</button>
+</view>
+
+<view class="card" wx:if="{{status}}">
+  <view>当前状态：{{status}}</view>
+  <view wx:if="{{ownerLocation}}" class="muted">车主已共享位置</view>
+</view>

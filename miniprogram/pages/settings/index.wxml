@@ -1,0 +1,6 @@
+<view class="card">
+  <view class="title">⚙️ 连接设置</view>
+  <input placeholder="服务地址，如 https://xxx.workers.dev" value="{{baseUrl}}" bindinput="onBaseUrl" style="margin-top:20rpx;border:1rpx solid #ddd;padding:16rpx;border-radius:12rpx;"/>
+  <input placeholder="用户ID，例如 xiaowang" value="{{userId}}" bindinput="onUserId" style="margin-top:12rpx;border:1rpx solid #ddd;padding:16rpx;border-radius:12rpx;"/>
+  <button class="btn-primary" style="margin-top:20rpx;" bindtap="save">保存</button>
+</view>
