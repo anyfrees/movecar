@@ -1,0 +1,9 @@
+<view class="card">
+  <view class="title">✅ 车主确认页面</view>
+  <view class="muted">用户ID：{{userId}}</view>
+  <view style="margin-top:20rpx;">请求者位置：</view>
+  <view class="muted" wx:if="{{hasLocation}}">纬度 {{loc.lat}}，经度 {{loc.lng}}</view>
+  <view class="muted" wx:else>暂无位置</view>
+  <button bindtap="loadLocation" style="margin-top:16rpx;">刷新请求者位置</button>
+  <button class="btn-primary" bindtap="confirm" loading="{{loading}}" style="margin-top:16rpx;">我已知晓，马上过去</button>
+</view>
